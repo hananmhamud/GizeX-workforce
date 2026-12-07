@@ -1,0 +1,6 @@
+{
+  "name": "AttendLedger",
+  "description": "Full-Stack Student Attendance & Leave Management System with role-based Student and Teacher portals, document uploads, analytics, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
